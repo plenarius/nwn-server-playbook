@@ -60,3 +60,7 @@ Every script, workflow and compose file the guide quotes is a file in this repos
 Nothing is quoted from a private repository.
 
 By James, known as plenarius.
+
+## Licence
+
+[MIT](LICENSE).
